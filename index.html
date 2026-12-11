@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,6 +13,7 @@
     />
     <link rel="stylesheet" href="style.css" />
     <script defer src="./script.js"></script>
+
     <title>
       Frontend Mentor | Newsletter sign-up form with success message
     </title>
@@ -21,67 +22,71 @@
     <div id="container">
       <!-- Sign-up form start -->
       <form id="form" action="success.html" method="GET" novalidate>
-   <div id="top">
-        <img
-          src="./assets/images/illustration-sign-up-mobile.svg"
-          alt="Newsletter sign-up illustration"
-          class="illustration-sign-up-mobile"
-        />
-              <img
-          src="./assets/images/illustration-sign-up-tablet.svg"
-          alt="Newsletter sign-up illustration"
-          class="illustration-sign-up-tablet"
-        />
-              <img
-          src="./assets/images/illustration-sign-up-desktop.svg"
-          alt="Newsletter sign-up illustration"
-          class="illustration-sign-up-desktop"
-        />
-</div>
-<div id="bottom">
-        <h1>Stay updated!</h1>
-        <p id="cta">
-          Join 60,000+ product managers receiving monthly updates on:
-        </p>
-
-        <ul>
-          <li>
-            <img src="./assets/images/icon-list.svg" alt="" />Product discovery
-            and building what matters
-          </li>
-          <li>
-            <img src="./assets/images/icon-list.svg" alt="" />Measuring to
-            ensure updates are a success
-          </li>
-          <li>
-            <img src="./assets/images/icon-list.svg" alt="" />And much more!
-          </li>
-        </ul>
-        <div id="email-address">
-          <div id="email-headings">
-            <label for="email">Email address</label>
-            <div id="error-message"></div>
-          </div>
-          <br />
-
-          <!-- Browsers will block form submission for missing or invalid "@"" symbol before the JavaScript runs, so the custom error messages might not appear.
-So I had to change the input type from "email" to "text" to give me full control over validation and error messages in the script file. -->
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="email@company.com"
-            required
-            onvalidate="this.setCustomValidity('')"
-            oninput="this.setCustomValidity('')"
+        <div id="top">
+          <img
+            src="./assets/images/illustration-sign-up-mobile.svg"
+            alt="Newsletter sign-up illustration"
+            class="illustration-sign-up-mobile"
           />
-          <br />
-          <input id="submit-button" type="submit" value="Subscribe to monthly newsletter"></div>
+          <img
+            src="./assets/images/illustration-sign-up-tablet.svg"
+            alt="Newsletter sign-up illustration"
+            class="illustration-sign-up-tablet"
+          />
+          <img
+            src="./assets/images/illustration-sign-up-desktop.svg"
+            alt="Newsletter sign-up illustration"
+            class="illustration-sign-up-desktop"
+          />
+        </div>
+        <div id="bottom">
+          <h1>Stay updated!</h1>
+          <p id="cta">
+            Join 60,000+ product managers receiving monthly updates on:
+          </p>
+
+          <ul>
+            <li>
+              <img src="./assets/images/icon-list.svg" alt="" />Product
+              discovery and building what matters
+            </li>
+            <li>
+              <img src="./assets/images/icon-list.svg" alt="" />Measuring to
+              ensure updates are a success
+            </li>
+            <li>
+              <img src="./assets/images/icon-list.svg" alt="" />And much more!
+            </li>
+          </ul>
+          <div id="email-address">
+            <div id="email-headings">
+              <label for="email">Email address</label>
+              <div id="error-message"></div>
+            </div>
+            <br />
+
+            <!-- Browsers will block form submission for missing or invalid "@"" symbol before the JavaScript runs, so the custom error messages might not appear.
+So I had to change the input type from "email" to "text" to give me full control over validation and error messages in the script file. -->
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="email@company.com"
+              required
+              onvalidate="this.setCustomValidity('')"
+              oninput="this.setCustomValidity('')"
+            />
+            <br />
+            <input
+              id="submit-button"
+              type="submit"
+              value="Subscribe to monthly newsletter"
+            />
+          </div>
         </div>
       </form>
     </div>
     <!-- Sign-up form end -->
-
-   
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   </body>
 </html>
