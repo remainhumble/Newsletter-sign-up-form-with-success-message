@@ -20,7 +20,7 @@
   <body>
     <div id="container">
       <!-- Sign-up form start -->
-      <form id="form" action="success.html" method="GET">
+      <form id="form" action="success.html" method="GET" novalidate>
    <div id="top">
         <img
           src="./assets/images/illustration-sign-up-mobile.svg"
@@ -67,10 +67,13 @@
           <!-- Browsers will block form submission for missing or invalid "@"" symbol before the JavaScript runs, so the custom error messages might not appear.
 So I had to change the input type from "email" to "text" to give me full control over validation and error messages in the script file. -->
           <input
-            type="text"
+            type="email"
             id="email"
             name="email"
             placeholder="email@company.com"
+            required
+            onvalidate="this.setCustomValidity('')"
+            oninput="this.setCustomValidity('')"
           />
           <br />
           <input id="submit-button" type="submit" value="Subscribe to monthly newsletter"></div>
